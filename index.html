@@ -211,6 +211,7 @@ function makeTerrain() {
 
 function carve(x, y, r) {
   tctx.globalCompositeOperation = 'destination-out';
+  tctx.fillStyle = '#000'; // opaque, or leftover gradient fills erase only part of the ground
   tctx.beginPath(); tctx.arc(x, y, r, 0, 7); tctx.fill();
   tctx.globalCompositeOperation = 'source-atop';
   tctx.strokeStyle = 'rgba(30,15,5,.6)'; tctx.lineWidth = 6;
